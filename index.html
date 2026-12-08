@@ -34,15 +34,15 @@ body{font-family:var(--font);background:var(--bg);color:var(--ink);font-weight:5
 a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .wm{height:56px;width:auto;display:block}
-.bar{background:var(--gold);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:.9rem;padding:11px 0}
+.bar{background:var(--gold);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:.72rem;padding:5px 0;line-height:1.2}
 .bar div{display:inline-block;animation:slide 22s linear infinite}
 .bar span{margin:0 18px}
 @keyframes slide{to{transform:translateX(-50%)}}
-header{position:absolute;left:0;right:0;top:41px;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:18px 20px;color:#fff}
+header{position:absolute;left:0;right:0;top:27px;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:18px 20px;color:#fff}
 header .l,header .r{display:flex;gap:18px;align-items:center;width:90px}header .r{justify-content:flex-end}
 header button{background:none;border:0;color:inherit;position:relative}
 .cnt{position:absolute;top:-8px;right:-10px;background:var(--gold);color:#fff;font-size:.65rem;font-weight:700;border-radius:99px;min-width:17px;height:17px;display:grid;place-items:center}
-.hero{position:relative;min-height:640px;background:radial-gradient(120% 80% at 75% 55%,#5a4632 0%,#241a12 45%,#0c0907 100%);color:#fff;padding:190px 24px 70px;overflow:hidden}
+.hero{position:relative;min-height:730px;background:radial-gradient(120% 80% at 75% 55%,#5a4632 0%,#241a12 45%,#0c0907 100%);color:#fff;padding:190px 24px 70px;overflow:hidden}
 .hero small{display:block;font-weight:600;letter-spacing:.04em;margin-bottom:18px}
 .hero h1{font-size:clamp(2.6rem,9vw,4.6rem);font-weight:600;line-height:1.02;max-width:420px}
 .pill{display:inline-block;background:var(--gold);color:#fff;border:0;border-radius:99px;padding:16px 38px;font-weight:700;margin-top:34px;transition:.3s}
@@ -196,7 +196,7 @@ body{background:#0c0c0e;color:#f2f0ec}
 #snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}
 #snow i{position:absolute;top:-12px;background:#fff;border-radius:50%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes fall{0%{transform:translate(0,0)}50%{transform:translate(18px,55vh)}100%{transform:translate(-10px,110vh)}}
-.hat{position:absolute;left:52%;top:-20px;width:30px;height:26px;transform:rotate(-14deg);pointer-events:none}
+.hat{position:absolute;left:52%;top:-16px;width:30px;height:26px;transform:rotate(-14deg);pointer-events:none}
 </style>
 </head>
 <body>
