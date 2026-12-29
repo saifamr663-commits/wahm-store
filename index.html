@@ -231,7 +231,7 @@ window.addEventListener('error',function(ev){var d=document.createElement('div')
 <main id="top">
 <section class="hero" id="heroSec">
   <small id="heroSmall">LUXURY IS A STATEMENT</small>
-  <h1 id="heroTitle">2 x 50ML For 1,000 EGP</h1>
+  <h1 id="heroTitle">2 x 50ML For 850 EGP</h1>
   <a href="#all" class="pill" id="heroBtn">EXPLORE</a>
   <img class="himg" id="heroImg" alt="WAHM Perfume" style="display:none">
   <div class="bot" id="heroBot" style="--c1:#e9e6df;--c2:#9b9890"><i></i><b id="heroBotLbl">WAHM</b></div>
@@ -548,7 +548,7 @@ function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
 function add(nm,q){if(q>0&&find(nm)&&window.fbq)fbq('track','AddToCart',{content_name:nm,value:find(nm)[2],currency:'EGP'});if(q>0&&SOLD_OUT.includes(nm)){toast(nm+' is sold out');return}cart[nm]=(cart[nm]||0)+q;if(cart[nm]<=0)delete cart[nm];save();sync();toast(q>0?nm+' added to cart':nm+' updated')}
 function sync(){if($('cnt'))$('cnt').textContent=count();drawCart()}
 function raw(){return Object.entries(cart).reduce((a,[k,v])=>a+(find(k)?find(k)[2]*v:0),0)}
-const PAIR_DISCOUNT=250; // خصم على كل ازازتين (550+550=1100 تبقى 1000)
+const PAIR_DISCOUNT=250; // خصم على كل ازازتين (550+550=1100 تبقى 850)
 function bottles(){return Object.entries(cart).filter(([k])=>find(k)).reduce((a,[k,v])=>a+v,0)}
 function bundle(){return Math.floor(bottles()/2)*PAIR_DISCOUNT}
 function total(){return raw()-bundle()}
